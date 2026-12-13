@@ -1,14 +1,17 @@
 <div align="center">
 
-<img src="https://silviaai.dev/silvia-logo-dark.svg" width="220" alt="Silvia"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./silvia-logo-dark.svg">
+  <img src="./silvia-logo.svg" width="220" alt="Silvia">
+</picture>
 
-### AI that does the real work, with people in charge.
+### Until the day every imagination is free to be expressed, and every ambition free to be built.
 
-We build deep into work people can't afford to get wrong — the AI carries the load, a person always has the final say.
+Silvia is the company behind **Supra**, an AI engineer that turns what you imagine into something that works.
 
-[![Website](https://img.shields.io/badge/website-silviaai.dev-000000?style=for-the-badge)](https://silviaai.dev)
-[![Skyline](https://img.shields.io/badge/skyline-building%20now-2ea44f?style=for-the-badge)](https://silviaai.dev/skyline/index.html)
-[![Status](https://img.shields.io/badge/company-early%20stage-orange?style=for-the-badge)](https://silviaai.dev)
+[![Website](https://img.shields.io/badge/website-silvia.dev-1F1C18?style=for-the-badge)](https://silvia.dev)
+[![Supra](https://img.shields.io/badge/supra-free%20beta-C2412B?style=for-the-badge)](https://supra.silvia.dev)
+[![Trust Center](https://img.shields.io/badge/trust-center-6B645A?style=for-the-badge)](https://trust.silvia.dev)
 
 </div>
 
@@ -16,68 +19,45 @@ We build deep into work people can't afford to get wrong — the AI carries the 
 
 ## Why we exist
 
-Most AI products offer a suggestion box. We don't.
+Somewhere tonight, someone is holding an idea too large for their hands.
 
-Silvia builds products that carry the real, repetitive load end to end — grading a stack, booking the appointment, preparing the manufacturing file — while a human stays the referee, never the data-entry clerk. **Not automation instead of people. Automation so people can do the part only they can do.**
-
-<br/>
-
-## How we build
-
-| | Principle | What it means |
-|---|---|---|
-| `01` | **AI does the work** | Not a suggestion box. Our products carry the real, repetitive load end to end. |
-| `02` | **Humans stay the authority** | The person sets the rules, reviews what matters, and always has the final say. |
-| `03` | **Safety is the default** | Conservative about automation by design. Confidence is surfaced, sensitive data is protected, and high-stakes work routes to a human. |
-| `04` | **Depth over breadth** | We go deep on one workflow at a time instead of bolting forty shallow features onto a chatbot. |
+We started Silvia because we believe the road from an idea to a real thing is about to become much shorter, and we would rather be the ones who shorten it. Every great thing walks the same small road: you imagine it, you express it, and then you build it, one honest hour at a time. Our work is to make that last part easier for everyone.
 
 <br/>
 
-## The portfolio
+## What we are building
 
-Five products. Five hard domains. One through-line: AI carries the load, people keep the wheel.
+### [Supra](https://supra.silvia.dev)
 
-<div align="center">
+Most tools wait to be told exactly what to do. Supra works more like a colleague you would trust with the hard part. You tell it what you wish existed, in whatever words you have, and it asks what you really meant.
 
-| Product | Domain | Status | For |
-|---|---|---|---|
-| **[Skyline](https://silviaai.dev/skyline/index.html)** — grading that ends in your gradebook | Education | ![building](https://img.shields.io/badge/-building%20now-2ea44f) | K-12 teachers & students |
-| **Scheduler** — conversations in, booked appointments out | Operations | ![dev](https://img.shields.io/badge/-in%20development-lightgrey) | Clinics, salons, front desks |
-| **Baton** — the conductor for a world of many AIs | AI coordination | ![dev](https://img.shields.io/badge/-in%20development-lightgrey) | Anyone juggling multiple AI tools |
-| **Supra** — Claude Code, for physical engineering | Engineering | ![dev](https://img.shields.io/badge/-in%20development-lightgrey) | CAD beginners & pro engineers |
-| **Companion** — everyday mental-health support | Mental health | ![dev](https://img.shields.io/badge/-in%20development-lightgrey) | Anyone who needs support on the way to human care |
+Then it gets to work. It writes what is missing, tests every piece, and comes back to tell you plainly what it did and what it is still unsure of.
 
-</div>
+- **Free beta** for Windows and macOS.
+- **Bring your own AI key.** Supra itself is free; you pay your AI provider directly.
+- **Honest by design.** When Supra can't stand behind its work, it says so.
 
-*Scheduler and Companion are working names.*
+Supra will not dream for you. That part is yours. It makes sure the dream survives the climb from your head into the world.
 
 <br/>
 
-## Trust & values
+## About our mark
 
-These aren't marketing lines — they're constraints we design against from the first commit.
-
-- 🧑‍⚖️ **Human in the loop, always** — the AI proposes and does the work; the human decides.
-- 🔒 **Privacy-first** — we minimize what we collect and protect what we hold. No training on sensitive user data without explicit consent.
-- 📐 **Built for the rules of each field** — FERPA- and COPPA-aware for education, clinically careful escalation for mental health. The domain's standards are the spec.
-- 🙌 **We don't replace people** — we remove the drudgery so teachers teach, clinicians care, and engineers engineer.
+Our mark is one line. It begins low, bends into the s of Silvia, and keeps rising until it holds a small red kite. The line is the person on the ground, holding on to an idea bigger than they are. The kite is the idea itself, already in the air. Everything we make is meant to be the wind.
 
 <br/>
 
-## Where we honestly are
+## Get in touch
 
-We're early, and we're honest about it. Only **Skyline** is currently building toward release. Everything else in the portfolio is in development and not yet available. We don't publish metrics, customers, or team details we can't yet stand behind — so consider this README a living document, not a highlight reel.
+- Say hello: [hello@silvia.dev](mailto:hello@silvia.dev)
+- Report a security issue: [security@silvia.dev](mailto:security@silvia.dev)
+- Privacy questions: [privacy@silvia.dev](mailto:privacy@silvia.dev)
+- How we handle security and data: [trust.silvia.dev](https://trust.silvia.dev)
 
 <br/>
 
 <div align="center">
 
-### Building in public
-
-We teach what we learn on **Token Lab**, an independent, editorially honest channel where we test, explain, and build with the latest AI tools.
-
-[![Follow along](https://img.shields.io/badge/follow%20along-silviaai.dev-000000?style=for-the-badge)](https://silviaai.dev/#mission)
-
-<sub>© 2026 Silvia, Inc. · Human in the loop, always.</sub>
+<sub>© 2026 Silvia · Not there yet. Walking anyway.</sub>
 
 </div>
